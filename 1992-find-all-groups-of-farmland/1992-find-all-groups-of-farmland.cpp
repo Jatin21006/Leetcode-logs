@@ -1,45 +1,27 @@
 class Solution {
 public:
     vector<vector<int>> findFarmland(vector<vector<int>>& land) {
-        int n=land.size();
-        int m=land[0].size();
+        int n = land.size();
+        int m = land[0].size();
         vector<vector<int>> ans;
-        vector<vector<bool>> vis(n,vector<bool>(m,false));
-        queue<pair<int,int>> q;
-        for(int i=0;i<n;i++){
-            for(int j=0;j<m;j++){
-                if(!vis[i][j]){
-                    if(land[i][j]){
-                        q.push({i,j});
-                        vis[i][j]=true;
-                        vector<int> temp(4);
-                        temp[0]=temp[2]=i;
-                        temp[1]=temp[3]=j;
-                        while(!q.empty()){
-                            auto it=q.front();
-                            int r=it.first;
-                            int c=it.second;
-                            q.pop();
-                            if(temp[2]+temp[3]<=r+c){
-                                temp[2]=r;
-                                temp[3]=c;
-                            }
-                            for(int k=0;k<2;k++){
-                                int nr=r+k;
-                                int nc=c+(1-k);
-                                if( nr<n && nc<m &&land[nr][nc] && !vis[nr][nc]){
-                                    q.push({nr,nc});
-                                    vis[nr][nc]=true;
-                                }
 
-                            }
-                        }
-                        ans.push_back(temp);
-                    }
-                }
+        for(int i = 0; i < n; i++){
+            for(int j = 0; j < m; j++){
+
+                if(!land[i][j]) continue;
+
+                if(i > 0 && land[i-1][j]) continue;
+                if(j > 0 && land[i][j-1]) continue;
+
+                int r = i, c = j;
+
+                while(r+1 < n && land[r+1][j]) r++;
+                while(c+1 < m && land[i][c+1]) c++;
+
+                ans.push_back({i, j, r, c});
             }
         }
+
         return ans;
-        
     }
 };
