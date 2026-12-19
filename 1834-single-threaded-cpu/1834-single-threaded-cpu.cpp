@@ -22,7 +22,7 @@ public:
             }
             //if no available task, just increase timer
             if(q.empty()){
-                time++;
+                time=tasks[i][0];
                 continue;
             }
             //do task with shortest processing time;
