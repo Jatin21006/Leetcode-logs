@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1547-minimum-cost-to-cut-a-stick](https://github.com/Jatin21006/Leetcode-logs/tree/master/1547-minimum-cost-to-cut-a-stick) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Jatin21006/Leetcode-logs/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1642-furthest-building-you-can-reach](https://github.com/Jatin21006/Leetcode-logs/tree/master/1642-furthest-building-you-can-reach) |
+| [1705-maximum-number-of-eaten-apples](https://github.com/Jatin21006/Leetcode-logs/tree/master/1705-maximum-number-of-eaten-apples) |
 | [1834-single-threaded-cpu](https://github.com/Jatin21006/Leetcode-logs/tree/master/1834-single-threaded-cpu) |
 | [1926-nearest-exit-from-entrance-in-maze](https://github.com/Jatin21006/Leetcode-logs/tree/master/1926-nearest-exit-from-entrance-in-maze) |
 | [1964-find-the-longest-valid-obstacle-course-at-each-position](https://github.com/Jatin21006/Leetcode-logs/tree/master/1964-find-the-longest-valid-obstacle-course-at-each-position) |
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Jatin21006/Leetcode-logs/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1488-avoid-flood-in-the-city](https://github.com/Jatin21006/Leetcode-logs/tree/master/1488-avoid-flood-in-the-city) |
 | [1642-furthest-building-you-can-reach](https://github.com/Jatin21006/Leetcode-logs/tree/master/1642-furthest-building-you-can-reach) |
+| [1705-maximum-number-of-eaten-apples](https://github.com/Jatin21006/Leetcode-logs/tree/master/1705-maximum-number-of-eaten-apples) |
 | [1927-sum-game](https://github.com/Jatin21006/Leetcode-logs/tree/master/1927-sum-game) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Jatin21006/Leetcode-logs/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2434-using-a-robot-to-print-the-lexicographically-smallest-string](https://github.com/Jatin21006/Leetcode-logs/tree/master/2434-using-a-robot-to-print-the-lexicographically-smallest-string) |
@@ -267,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1353-maximum-number-of-events-that-can-be-attended](https://github.com/Jatin21006/Leetcode-logs/tree/master/1353-maximum-number-of-events-that-can-be-attended) |
 | [1488-avoid-flood-in-the-city](https://github.com/Jatin21006/Leetcode-logs/tree/master/1488-avoid-flood-in-the-city) |
 | [1642-furthest-building-you-can-reach](https://github.com/Jatin21006/Leetcode-logs/tree/master/1642-furthest-building-you-can-reach) |
+| [1705-maximum-number-of-eaten-apples](https://github.com/Jatin21006/Leetcode-logs/tree/master/1705-maximum-number-of-eaten-apples) |
 | [1834-single-threaded-cpu](https://github.com/Jatin21006/Leetcode-logs/tree/master/1834-single-threaded-cpu) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Jatin21006/Leetcode-logs/tree/master/2333-minimum-sum-of-squared-difference) |
 ## Quickselect
