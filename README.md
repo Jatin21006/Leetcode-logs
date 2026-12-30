@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/Jatin21006/Leetcode-logs/tree/master/0209-minimum-size-subarray-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Jatin21006/Leetcode-logs/tree/master/0215-kth-largest-element-in-an-array) |
 | [0221-maximal-square](https://github.com/Jatin21006/Leetcode-logs/tree/master/0221-maximal-square) |
+| [0229-majority-element-ii](https://github.com/Jatin21006/Leetcode-logs/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/Jatin21006/Leetcode-logs/tree/master/0238-product-of-array-except-self) |
 | [0274-h-index](https://github.com/Jatin21006/Leetcode-logs/tree/master/0274-h-index) |
 | [0300-longest-increasing-subsequence](https://github.com/Jatin21006/Leetcode-logs/tree/master/0300-longest-increasing-subsequence) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/Jatin21006/Leetcode-logs/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/Jatin21006/Leetcode-logs/tree/master/0169-majority-element) |
 | [0187-repeated-dna-sequences](https://github.com/Jatin21006/Leetcode-logs/tree/master/0187-repeated-dna-sequences) |
+| [0229-majority-element-ii](https://github.com/Jatin21006/Leetcode-logs/tree/master/0229-majority-element-ii) |
 | [0424-longest-repeating-character-replacement](https://github.com/Jatin21006/Leetcode-logs/tree/master/0424-longest-repeating-character-replacement) |
 | [0433-minimum-genetic-mutation](https://github.com/Jatin21006/Leetcode-logs/tree/master/0433-minimum-genetic-mutation) |
 | [0740-delete-and-earn](https://github.com/Jatin21006/Leetcode-logs/tree/master/0740-delete-and-earn) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0016-3sum-closest](https://github.com/Jatin21006/Leetcode-logs/tree/master/0016-3sum-closest) |
 | [0169-majority-element](https://github.com/Jatin21006/Leetcode-logs/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Jatin21006/Leetcode-logs/tree/master/0215-kth-largest-element-in-an-array) |
+| [0229-majority-element-ii](https://github.com/Jatin21006/Leetcode-logs/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/Jatin21006/Leetcode-logs/tree/master/0274-h-index) |
 | [0354-russian-doll-envelopes](https://github.com/Jatin21006/Leetcode-logs/tree/master/0354-russian-doll-envelopes) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Jatin21006/Leetcode-logs/tree/master/0628-maximum-product-of-three-numbers) |
@@ -161,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Jatin21006/Leetcode-logs/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Jatin21006/Leetcode-logs/tree/master/0229-majority-element-ii) |
 | [0274-h-index](https://github.com/Jatin21006/Leetcode-logs/tree/master/0274-h-index) |
 | [1122-relative-sort-array](https://github.com/Jatin21006/Leetcode-logs/tree/master/1122-relative-sort-array) |
 | [1267-count-servers-that-communicate](https://github.com/Jatin21006/Leetcode-logs/tree/master/1267-count-servers-that-communicate) |
@@ -622,4 +626,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Jatin21006/Leetcode-logs/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/Jatin21006/Leetcode-logs/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
