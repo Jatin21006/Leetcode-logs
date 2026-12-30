@@ -2,18 +2,22 @@ class Solution {
 public:
     int majorityElement(vector<int>& nums) {
         int n=nums.size();
-        unordered_map<int,int> freq;
-        int max_freq=1;
-        int ans=nums[0];
-        freq[nums[0]]=1;
-        for(int i=1;i<n;i++){
-            freq[nums[i]]++;
-            if(freq[nums[i]]>max_freq){
+        int ans;
+        int count=0;
+        for(int i=0;i<n;i++){
+            if(count==0){
                 ans=nums[i];
-                max_freq=freq[nums[i]];
+                cout<<ans;
+                count=1;
             }
+            else if(nums[i]==ans)count++;
+            else{
+                count--;
+            }
+
         }
         return ans;
+        
 
         
     }
