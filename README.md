@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0057-insert-interval](https://github.com/Jatin21006/Leetcode-logs/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/Jatin21006/Leetcode-logs/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/Jatin21006/Leetcode-logs/tree/master/0064-minimum-path-sum) |
+| [0075-sort-colors](https://github.com/Jatin21006/Leetcode-logs/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Jatin21006/Leetcode-logs/tree/master/0084-largest-rectangle-in-histogram) |
 | [0120-triangle](https://github.com/Jatin21006/Leetcode-logs/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Jatin21006/Leetcode-logs/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/Jatin21006/Leetcode-logs/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/Jatin21006/Leetcode-logs/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/Jatin21006/Leetcode-logs/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Jatin21006/Leetcode-logs/tree/master/0215-kth-largest-element-in-an-array) |
 | [0229-majority-element-ii](https://github.com/Jatin21006/Leetcode-logs/tree/master/0229-majority-element-ii) |
@@ -411,6 +413,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Jatin21006/Leetcode-logs/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/Jatin21006/Leetcode-logs/tree/master/0011-container-with-most-water) |
 | [0016-3sum-closest](https://github.com/Jatin21006/Leetcode-logs/tree/master/0016-3sum-closest) |
+| [0075-sort-colors](https://github.com/Jatin21006/Leetcode-logs/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Jatin21006/Leetcode-logs/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/Jatin21006/Leetcode-logs/tree/master/0189-rotate-array) |
 | [0443-string-compression](https://github.com/Jatin21006/Leetcode-logs/tree/master/0443-string-compression) |
@@ -629,4 +632,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Jatin21006/Leetcode-logs/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Jatin21006/Leetcode-logs/tree/master/0229-majority-element-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Jatin21006/Leetcode-logs/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Jatin21006/Leetcode-logs/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
